@@ -1,4 +1,4 @@
-/* Ritual 14 (_v12): la _v11 con los cambios de Raquel. Oro y crema de su logo, letra más pequeña, marcas, CA/ES */
+/* Ritual 15 (_v13): la _v12 con la cinta de marcas y productos de ejemplo. Oro y crema de su logo, letra más pequeña, marcas, CA/ES */
 @font-face{font-family:Rosario;src:url(rosario-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Rosario;src:url(rosario-600.woff2) format("woff2");font-weight:600;font-display:swap}
 /* oro = la tinta de su logo (12-logo-actual.jpg, #805D1A); crema = su fondo, un punto más claro. Texto oro sobre crema 5,2:1, crema sobre oro 5,2:1 */
@@ -57,21 +57,26 @@ small{display:block;font-size:15px;line-height:1.4;margin-top:2px;color:var(--gr
 .iva{margin-top:36px;font-size:14px;color:var(--gris)}
 .reserva{margin-top:16px;padding-left:0}
 
-/* marcas (logos oficiales a una tinta) y productos (huecos hasta que lleguen sus fotos) */
+/* marcas: cinta continua de logos a una tinta, sin marcos (_v13); productos: packshots oficiales de ejemplo sobre el crema */
 .marcas{margin:0 var(--m);padding:72px 16px 120px;border-top:1px solid rgba(128,93,26,.35)}
 .marcas h2{font-size:clamp(48px,5.4vw,88px)}
 .marcas .intro{max-width:34em;margin-top:24px;font-size:17px}
-.logos{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px}
-.logos li{display:flex;flex-direction:column;gap:10px}
+.cinta{display:flex;margin:48px calc(-16px - var(--m)) 0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.cinta::-webkit-scrollbar{display:none}
+.cinta:active{cursor:grabbing}
+.cinta:focus-visible{outline:2px solid var(--oro);outline-offset:6px}
+.logos{list-style:none;display:flex;align-items:center;flex:none;gap:0;padding:26px 0}
+.logos li{flex:none;padding:0 clamp(44px,5vw,84px)}
+.logos{--k:60px}
+.logos img{height:calc(var(--k) / var(--sr));width:auto;max-width:none;user-select:none;-webkit-user-drag:none}
 .hueco{position:relative;display:grid;place-items:center;aspect-ratio:3/2;border:1px dashed var(--oro);background:rgba(235,227,211,.6);font-weight:600;font-size:17px;text-align:center;padding:12px}
 .hueco i{position:absolute;top:8px;left:10px;font-style:normal;font-weight:400;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--oro)}
-.logos small{margin:0}
-.logo{display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;background:var(--placa);--k:66px}
-.logo img{height:calc(var(--k) / var(--sr));width:auto;max-width:78%}
 .marcas h3{font-weight:400;font-size:clamp(26px,2.4vw,38px);letter-spacing:-.015em;line-height:1.1;color:var(--oro);margin-top:84px}
 .prods{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,240px));gap:12px;margin-top:32px}
-.prods .hueco{aspect-ratio:1;font-weight:400;font-size:15px;color:var(--gris)}
-.prods p{font-size:15px;margin-top:10px;color:var(--gris)}
+.prods img{width:100%;aspect-ratio:1;background:var(--placa)}
+.prods p{font-size:15px;line-height:1.35;margin-top:12px;color:var(--tinta)}
+.prods p small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--oro);margin-bottom:3px}
+.nota-ej{margin-top:22px;font-size:13px;color:var(--gris)}
 
 /* dónde */
 .donde{display:grid;grid-template-columns:1fr 1fr;margin:0 var(--m) var(--m);background:var(--oro);color:var(--crema)}
@@ -111,14 +116,13 @@ small{display:block;font-size:15px;line-height:1.4;margin-top:2px;color:var(--gr
   h2{font-size:20vw}.carta div+div{margin-top:64px}
   .suelto{padding-left:0;font-size:16px}.laser{margin-top:60px}.laser+.suelto{margin-top:24px}
   .marcas{padding:52px 8px 80px}.marcas h2{font-size:15vw}.marcas .intro{font-size:16px}
-  .logos{grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
-  .logo{--k:48px}
+  .cinta{margin-top:32px;margin-left:calc(-8px - var(--m));margin-right:calc(-8px - var(--m))}.logos{--k:44px;padding:18px 0}.logos li{padding:0 32px}
   .prods{grid-template-columns:1fr 1fr;gap:10px}
   .marcas h3{margin-top:60px;font-size:26px}
   .donde{display:block}.donde img{height:auto}.donde .txt{padding:32px 20px 100px;font-size:16px;gap:20px}.donde h2{font-size:15vw;margin-bottom:6px}
   .muestra{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
 }
-@media (max-width:360px){.nombre img{width:118px}.top{font-size:14px;padding-left:12px;padding-right:10px}.top nav{gap:8px}.acc{gap:16px}.logos small{font-size:14px}}
+@media (max-width:360px){.nombre img{width:118px}.top{font-size:14px;padding-left:12px;padding-right:10px}.top nav{gap:8px}.acc{gap:16px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cita{transition:none}}
 
 /* movimiento (igual que la _v11): la foto se descubre al entrar, el titular sube por líneas, las fotos se revelan al bajar. Una sola curva */

@@ -81,25 +81,26 @@
 </section>
 
 <!-- Marcas: solo las que salen en su material (carta de Koibox: Thalgo, Mesoestetic; foto 10.jpg: Thalgo, Selvert Thermal;
-     foto 2.jpg: ONIX Infinity de Novasonix; 11-laser-leaseir.jpg: Leaseir). Logos oficiales a una tinta en oro (fuentes en _lab/logos/fuentes.md); fotos de producto pendientes de Raquel. -->
+     foto 2.jpg: ONIX Infinity de Novasonix; 11-laser-leaseir.jpg: Leaseir). Logos oficiales a una tinta en oro (fuentes en _lab/logos/fuentes.md); fotos de producto: packshots oficiales de ejemplo (fuentes en _lab/productos/fuentes.md) hasta que Raquel diga cuáles vende. -->
 <section class="marcas" aria-label="Marques i productes">
   <h2>Marques</h2>
   <p class="intro">Les marques amb què treballem a cabina i les dels productes que tenim a la venda a la recepció.</p>
-  <ul class="logos">
-<li><div class="logo"><img src="thalgo.webp" width="746" height="220" style="--sr:1.842" loading="lazy" alt="Thalgo"></div><small>Facials i corporals a cabina</small></li>
-<li><div class="logo"><img src="mesoestetic.svg" width="164" height="22" style="--sr:3.1" loading="lazy" alt="Mesoestetic"></div><small>Facials a cabina</small></li>
-<li><div class="logo"><img src="selvert-thermal.svg" width="355" height="141" style="--sr:1.42" loading="lazy" alt="Selvert Thermal"></div><small>Productes a la recepció</small></li>
-<li><div class="logo"><img src="novasonix.webp" width="1411" height="235" style="--sr:2.8" loading="lazy" alt="Novasonix"></div><small>Aparell de radiofreqüència ONIX Infinity</small></li>
-<li><div class="logo"><img src="leaseir.webp" width="1080" height="326" style="--sr:1.82" loading="lazy" alt="Leaseir"></div><small>Làser de díode</small></li>
-  </ul>
+  <div class="cinta" tabindex="0" aria-label="Marques, en una cinta que es pot arrossegar"><ul class="logos">
+<li><img src="thalgo.webp" width="746" height="220" style="--sr:1.842" loading="lazy" draggable="false" alt="Thalgo"></li>
+<li><img src="mesoestetic.svg" width="164" height="22" style="--sr:3.1" loading="lazy" draggable="false" alt="Mesoestetic"></li>
+<li><img src="selvert-thermal.svg" width="355" height="141" style="--sr:1.42" loading="lazy" draggable="false" alt="Selvert Thermal"></li>
+<li><img src="novasonix.webp" width="1411" height="235" style="--sr:2.8" loading="lazy" draggable="false" alt="Novasonix"></li>
+<li><img src="leaseir.webp" width="1080" height="326" style="--sr:1.82" loading="lazy" draggable="false" alt="Leaseir"></li>
+  </ul></div>
   <h3>Productes que venem</h3>
   <p class="intro">A la recepció tens a la venda productes de Selvert Thermal i Thalgo per continuar el tractament a casa.</p>
   <ul class="prods">
-<li><div class="hueco"><i>Foto pendent</i></div><p>Producte i preu pendents</p></li>
-<li><div class="hueco"><i>Foto pendent</i></div><p>Producte i preu pendents</p></li>
-<li><div class="hueco"><i>Foto pendent</i></div><p>Producte i preu pendents</p></li>
-<li><div class="hueco"><i>Foto pendent</i></div><p>Producte i preu pendents</p></li>
+<li><img src="selvert-golden-peptide-lift-400.webp" srcset="selvert-golden-peptide-lift-400.webp 400w, selvert-golden-peptide-lift-720.webp 720w" sizes="(max-width:760px) 46vw, 240px" width="720" height="720" loading="lazy" alt="Selvert Thermal, Golden Peptide Lift, crema reafirmant"><p><small>Selvert Thermal</small>Golden Peptide Lift, crema reafirmant</p></li>
+<li><img src="selvert-pure-vitamin-c-400.webp" srcset="selvert-pure-vitamin-c-400.webp 400w, selvert-pure-vitamin-c-720.webp 720w" sizes="(max-width:760px) 46vw, 240px" width="720" height="720" loading="lazy" alt="Selvert Thermal, Pure Vitamin C, sèrum"><p><small>Selvert Thermal</small>Pure Vitamin C, sèrum</p></li>
+<li><img src="thalgo-cold-cream-marine-huile-400.webp" srcset="thalgo-cold-cream-marine-huile-400.webp 400w, thalgo-cold-cream-marine-huile-720.webp 720w" sizes="(max-width:760px) 46vw, 240px" width="720" height="720" loading="lazy" alt="Thalgo, Cold Cream Marine, oli-sèrum"><p><small>Thalgo</small>Cold Cream Marine, oli-sèrum</p></li>
+<li><img src="thalgo-hyalu-procollagene-400.webp" srcset="thalgo-hyalu-procollagene-400.webp 400w, thalgo-hyalu-procollagene-720.webp 720w" sizes="(max-width:760px) 46vw, 240px" width="720" height="720" loading="lazy" alt="Thalgo, Hyalu-Procollagène, mascareta"><p><small>Thalgo</small>Hyalu-Procollagène, mascareta</p></li>
   </ul>
+  <p class="nota-ej">Imatges d'exemple: aquí aniran els productes que teniu a la recepció.</p>
 </section>
 
 <section class="donde" id="donde" aria-label="On som">
@@ -118,10 +119,16 @@
 
 <a class="cita" href="https://reservas.koibox.cloud/lara-estetic-sol" rel="noopener">Demana hora</a>
 <script>
+(function(){var c=document.querySelector('.cinta');if(!c)return;var u=c.querySelector('.logos');c.classList.add('viva');var n=0;while(n<12&&c.scrollWidth<Math.max(c.clientWidth,1920)+u.offsetWidth*2){var k=u.cloneNode(true);k.setAttribute('aria-hidden','true');k.querySelectorAll('img').forEach(function(i){i.alt=''});c.appendChild(k);n++}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var pos=c.scrollLeft,para=0,last=0,v=.032;
+function on(){para=Date.now()+1800}c.addEventListener('pointerenter',function(){para=Infinity});c.addEventListener('pointerleave',on);c.addEventListener('touchstart',function(){para=Infinity},{passive:true});c.addEventListener('touchend',on,{passive:true});c.addEventListener('focusin',function(){para=Infinity});c.addEventListener('focusout',on);
+var dx=null;c.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;dx=e.clientX+c.scrollLeft;c.setPointerCapture(e.pointerId)});c.addEventListener('pointermove',function(e){if(dx===null)return;c.scrollLeft=dx-e.clientX;pos=c.scrollLeft});c.addEventListener('pointerup',function(){dx=null});
+c.addEventListener('scroll',function(){if(Math.abs(c.scrollLeft-Math.round(pos))>1)pos=c.scrollLeft},{passive:true});
+function f(t){var dt=last?Math.min(t-last,50):0;last=t;var w=u.offsetWidth;if(Date.now()>para&&w){pos+=v*dt}if(w){if(pos>=w)pos-=w;if(pos<0)pos+=w}var r=Math.round(pos);if(r!==c.scrollLeft)c.scrollLeft=r;requestAnimationFrame(f)}requestAnimationFrame(f)})();
 (function(){var d=document.documentElement;if('IntersectionObserver' in window){d.classList.add('vigila');new IntersectionObserver(function(es){d.classList.toggle('pasada',!es[0].isIntersecting)},{threshold:.35}).observe(document.querySelector('.hero'))}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;d.classList.add('mueve');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
-document.querySelectorAll('.bloque img,.carta img,.donde img,h2,h3,.grande,.resena,.carta li,.suelto,.logos li,.prods li').forEach(function(el){el.classList.add('rev');io.observe(el)});})()
+document.querySelectorAll('.bloque img,.carta img,.donde img,h2,h3,.grande,.resena,.carta li,.suelto,.cinta,.prods li').forEach(function(el){el.classList.add('rev');io.observe(el)});})()
 </script>
 </body>
 </html>
